@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+#documents-section .row .card img{
+  height: 40vh;
+}
+
+#photograph-section .row .card img{
+    height: 50vh;
+}
+
+#photograph-section .row .card img:hover{
+    scale: 1.1;
+    transition: 0.3s !important;
+}
+#document-source .row .card img{
+   height:50vh;
+}
+  .hover-opacity-100:hover {
+                opacity: 1 !important;
+            }
